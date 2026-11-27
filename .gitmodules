@@ -8,6 +8,9 @@
 [submodule "RcmdrPlugin.orloca"]
 	path = RcmdrPlugin.orloca
 	url = https://github.com/cran/RcmdrPlugin.orloca
+[submodule "RcmdrPlugin.survival"]
+	path = RcmdrPlugin.survival
+	url = https://github.com/cran/RcmdrPlugin.survival
 [submodule "adea"]
 	path = adea
 	url = https://github.com/cran/adea
